@@ -1,0 +1,1 @@
+Nadat ik de website heb getest zag ik dat het was gelukt. Ik had de fout gemaakt dat ik als eerst bezig was met de desktop pagina maar daarna had ik het opnieuw omgebouwd naar de mobiele versie en was het gelukt. De website is nu responsive.
